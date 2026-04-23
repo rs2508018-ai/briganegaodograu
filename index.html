@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Negão do Grau vs Ytallo Tiktoker - Batalha Épica!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Batalha Épica: Negão do Grau vs Ytallo Tiktoker</h1>
+        <div class="online-counter">Visitantes Online: <span id="online-count">0</span></div>
+    </header>
+
+    <section class="about">
+        <h2>Sobre o Evento</h2>
+        <p><strong>Localização:</strong> Praça do Teles</p>
+        <p><strong>Organizadores:</strong> Bielzin Chucro (Luvas de Box) e Santos (Comentarista)</p>
+    </section>
+
+    <section class="hero">
+        <div class="fighter left">
+            <img src="negaodogray.webp" alt="Negão do Grau" id="fighter1">
+            <h2>Negão do Grau</h2>
+        </div>
+        <div class="vs">
+            <span>VS</span>
+        </div>
+        <div class="fighter right">
+            <img src="ytallotiktoker.png" alt="Ytallo Tiktoker" id="fighter2">
+            <h2>Ytallo Tiktoker</h2>
+        </div>
+    </section>
+
+    <section class="voting">
+        <h2>Quem ganha essa briga?</h2>
+        <div class="vote-buttons">
+            <button id="vote-negao" class="vote-btn negao">🔴 Votar em Negão do Grau</button>
+            <button id="vote-ytallo" class="vote-btn ytallo">🔵 Votar em Ytallo Tiktoker</button>
+        </div>
+        <div class="results">
+            <div class="result negao">
+                <span class="name">Negão do Grau</span>
+                <span class="votes" id="votes-negao">0</span> votos (<span id="percent-negao">0%</span>)
+            </div>
+            <div class="progress-bar">
+                <div class="progress negao" id="bar-negao" style="width: 0%"></div>
+                <div class="progress ytallo" id="bar-ytallo" style="width: 0%"></div>
+            </div>
+            <div class="result ytallo">
+                <span class="name">Ytallo Tiktoker</span>
+                <span class="votes" id="votes-ytallo">0</span> votos (<span id="percent-ytallo">0%</span>)
+            </div>
+        </div>
+        <div id="vote-message" class="message"></div>
+    </section>
+
+    <section class="event">
+        <h2>Próximo Evento: Batalha Épica</h2>
+        <p>Data: 25 de Abril de 2026</p>
+        <p>Local: Arena Virtual</p>
+        <p>Não perca essa luta histórica!</p>
+    </section>
+
+    <section class="timer">
+        <h3>Tempo para o início da luta:</h3>
+        <div id="countdown">00:00:00</div>
+    </section>
+
+    <section class="comments">
+        <h3>Comentários dos Fãs</h3>
+        <div class="comment">
+            <strong>Fã1:</strong> Vai Negão, você é o rei!
+        </div>
+        <div class="comment">
+            <strong>Fã2:</strong> Ytallo vai dominar o TikTok!
+        </div>
+        <div class="comment">
+            <strong>Fã3:</strong> Essa briga vai ser épica!
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
